@@ -6,7 +6,7 @@
       "data": {
         "acwSettings_wrapupPrompt": "OPTIONAL",
         "autoAnswerOnly": false,
-        "description": "this is a an update",
+        "description": "this is a test",
         "division": {
           "lookup_method": "query",
           "value": "name=\"Home\""
