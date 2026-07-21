@@ -17,6 +17,9 @@ env:
   # 827a01988bbfb3bf76502ded2fc7c63dcc97f6ff7cc8a3a5b18b49e68114c8489bda4b633fbab269b070e72890babd31
   # 236794163cac64e17cd2d1efc13cc38ef4846d8ffb33fc29f93ed0e119fad30b05e60269af6815302fe06fd05a45c60b
   # ${{ secrets.INPROD_API_KEY }}
+  INPROD_FILES: |
+    THUNDER_LOGO_URL=./assets/thunder-logo.jpg
+    GOOGLE_LOGO_URL=./assets/google-logo.png
 
 jobs:
   deploy:
