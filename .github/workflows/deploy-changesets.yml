@@ -31,7 +31,7 @@ jobs:
           echo "environment=${{ github.ref_name }}" >> $GITHUB_OUTPUT
 
       - name: Deploy changesets
-        uses: inprod/github-run-changesets@main
+        uses: ps-jan/github-run-changesets@main
         with:
           changeset_file: changesets/*
           environment: ${{ steps.set-env.outputs.environment }}
