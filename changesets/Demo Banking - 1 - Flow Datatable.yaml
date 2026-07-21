@@ -1,0 +1,101 @@
+action:
+- action: gencloud-create
+  action_id: 2092
+  data:
+    division:
+      lookup_method: query
+      value: name="Home"
+    name: Banking_Department_Map
+    referenceKeyLabel: Department_ID
+    schemaProperties:
+    - default: ''
+      displayOrder: '1'
+      key: DepartmentName
+      title: DepartmentName
+      type: string
+    - default: ''
+      displayOrder: '2'
+      key: TargetQueue
+      title: TargetQueue
+      type: string
+    - default: '0'
+      displayOrder: '3'
+      key: PriorityLevel
+      title: PriorityLevel
+      type: integer
+    - default: '1'
+      displayOrder: '4'
+      key: DtmfDigit
+      title: DtmfDigit
+      type: integer
+  evaluator_script: null
+  evaluator_script_searches: []
+  iterator_script: null
+  iterator_script_ecmascript_standard: es6
+  iterator_script_searches: []
+  object_lookup: null
+  object_type: GenCloudFlowsDatatables
+- action: gencloud-update
+  action_id: 2129
+  data:
+    records:
+    - _is_delete: false
+      inprod_action: create
+      inprod_query: null
+      key: DEPT_CREDIT
+      record:
+        DepartmentName: Credit Card Services
+        DtmfDigit: 2
+        PriorityLevel: 2
+        TargetQueue: Bank_Credit_Card_Queue
+    - _is_delete: false
+      inprod_action: create
+      inprod_query: null
+      key: DEPT_FRAUD
+      record:
+        DepartmentName: Fraud and Security Alerts
+        DtmfDigit: 4
+        PriorityLevel: 10
+        TargetQueue: Bank_Fraud_Hotline_Queue
+    - _is_delete: false
+      inprod_action: create
+      inprod_query: null
+      key: DEPT_GENERAL
+      record:
+        DepartmentName: Other Concerns
+        DtmfDigit: 5
+        PriorityLevel: 1
+        TargetQueue: Bank_General_Inquiries_Queue
+    - _is_delete: false
+      inprod_action: create
+      inprod_query: null
+      key: DEPT_INVEST
+      record:
+        DepartmentName: Wealth & Investment
+        DtmfDigit: 3
+        PriorityLevel: 5
+        TargetQueue: Bank_Wealth_Management_Queue
+    - _is_delete: false
+      inprod_action: create
+      inprod_query: null
+      key: DEPT_SAVINGS
+      record:
+        DepartmentName: Savings & Checking
+        DtmfDigit: 1
+        PriorityLevel: 1
+        TargetQueue: Bank_Retail_Support_Queue
+  evaluator_script: null
+  evaluator_script_searches: []
+  iterator_script: null
+  iterator_script_ecmascript_standard: es6
+  iterator_script_searches: []
+  object_lookup:
+    lookup_method: query
+    value: name="Banking_Department_Map"
+  object_type: GenCloudFlowsDatatables
+enforcing: true
+environment: 10
+name: Demo Banking Flow Datatable
+run_in_background: false
+run_type: stop
+variable: []

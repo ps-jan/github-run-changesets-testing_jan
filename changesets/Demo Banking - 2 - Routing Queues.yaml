@@ -1,0 +1,71 @@
+action:
+- action: gencloud-create
+  action_id: 2084
+  data:
+    acwSettings_wrapupPrompt: OPTIONAL
+    autoAnswerOnly: false
+    division:
+      lookup_method: query
+      value: name="Home"
+    lastAgentRoutingMode: AnyAgent
+    mediaSettings_call_alertingTimeoutSeconds: '8'
+    mediaSettings_call_serviceLevel_durationMs: '20000'
+    mediaSettings_call_serviceLevel_percentage: '0.80'
+    mediaSettings_callback_alertingTimeoutSeconds: '30'
+    mediaSettings_callback_autoDialDelaySeconds: '300'
+    mediaSettings_callback_autoEndDelaySeconds: '300'
+    mediaSettings_callback_enableAutoDialAndEnd: false
+    mediaSettings_callback_mode: AgentFirst
+    mediaSettings_callback_serviceLevel_durationMs: '20000'
+    mediaSettings_callback_serviceLevel_percentage: '0.80'
+    mediaSettings_chat_alertingTimeoutSeconds: '30'
+    mediaSettings_chat_serviceLevel_durationMs: '20000'
+    mediaSettings_chat_serviceLevel_percentage: '0.80'
+    mediaSettings_email_alertingTimeoutSeconds: '300'
+    mediaSettings_email_serviceLevel_durationMs: '86400000'
+    mediaSettings_email_serviceLevel_percentage: '0.80'
+    mediaSettings_message_alertingTimeoutSeconds: '30'
+    mediaSettings_message_serviceLevel_durationMs: '20000'
+    mediaSettings_message_serviceLevel_percentage: '0.80'
+    name: '[?? currentQueue ??]'
+    scoringMethod: TimestampAndPriority
+    skillEvaluationMethod: ALL
+    suppressInQueueCallRecording: true
+  evaluator_script: "(function() {\n  return {\n    \"currentQueue\": JSON.parse(routeQueues)[inprod_iteration-1]\n\
+    \  }\n})()"
+  evaluator_script_searches: []
+  iterator_script: "(function() {\n  return JSON.parse(routeQueues).length;\n})()"
+  iterator_script_ecmascript_standard: es6
+  iterator_script_searches: []
+  object_lookup: null
+  object_type: GenCloudRoutingQueues
+- action: gencloud-update
+  action_id: 2086
+  data:
+    memberGroups:
+    - lookup_method: query
+      value: name="All Staff"
+  evaluator_script: null
+  evaluator_script_searches: []
+  iterator_script: null
+  iterator_script_ecmascript_standard: es6
+  iterator_script_searches: []
+  object_lookup:
+    lookup_method: query
+    value: name="Bank_General_Inquiries_Queue"
+  object_type: GenCloudRoutingQueues
+enforcing: true
+environment: 10
+name: Demo Banking Routing Queues
+run_in_background: false
+run_type: stop
+variable:
+- environment: null
+  mask_value: false
+  name: routeQueues
+  value: '["Bank_Credit_Card_Queue", "Bank_Fraud_Hotline_Queue", "Bank_General_Inquiries_Queue",
+    "Bank_Wealth_Management_Queue", "Bank_Retail_Support_Queue"]'
+- environment: null
+  mask_value: false
+  name: currentQueue
+  value: Test
