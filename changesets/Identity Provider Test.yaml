@@ -1,0 +1,34 @@
+action:
+- action: gencloud-create
+  action_id: 2131
+  data:
+    certificates:
+    - derData: MIIDBzCCAe+gAwIBAgIFALLZ+hYwDQYJKoZIhvcNAQELBQAwRTEWMBQGA1UEAwwNYW1hem9uYXdzLmNvbTENMAsGA1UECwwESURBUzEPMA0GA1UECgwGQW1hem9uMQswCQYDVQQGEwJVUzAeFw0yNTAzMjkxMjQ5MTFaFw0zMDAzMjkxMjQ5MTFaMEUxFjAUBgNVBAMMDWFtYXpvbmF3cy5jb20xDTALBgNVBAsMBElEQVMxDzANBgNVBAoMBkFtYXpvbjELMAkGA1UEBhMCVVMwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDg4gatu4wlA4NP2HefSLasj1I4TRQH6CDXIudZXq8bk/k0Twxf5g1yQPPCpGI2rnzy+lAiO5QNJXoxL1CdhqYyd6WqAM/iR6hOXJ3fC6FzpXgvb9ObNDrBQv7mlEZgnxfpuOScKDRKUJq/rAH5PckI4b1pC3mh5G8Ku5APVkXdi3m5zR8zlhZq/t5qR+sLgvmI5mP/dthQ2T9OY39g1o694jEQET6ZExJ+7GYeELcFstRx/b9rsW++RzqyOkd+6qJNE3G0+a8ZAJpZfkIhMGsUgw/q5DaEbi9N7qeItRA/cLnJ94qC5Ija6rWJDH/d2IVLPlA60fbef6mNeq8uRotJAgMBAAEwDQYJKoZIhvcNAQELBQADggEBALCXeBHZqcgVcpdU/6SyuDzRMAlqG01QmX41p+byq8f14BVR/Mr1FTvf47PVU0j8dVyPwBww7eXAtzy05HRn4MfN3Rb5RZTz5UI2MvNjuL3a7SikrrMz9PXG84OuGygnKEQSuUUVi+A1COCKGltbCZFMdzWY+gmIkL2gpkVjbtrLtXXKufbhwoCsTlWlp4tim+/FPk4dve+lGqhBUZEdYWmwil57iz5MnQt6VFEsCKF3IPpwXr4ZQuMiY8yQ8kSMX8Pg13aDhKTvs4RA/P/r1uAArBUC4oW138NmhLNv+tuMD+yo53wBAczwW/bdMlGmKL9EfOZsqUAPQNFshaZQJbg=
+      expirationDate: '2030-03-29T12:49:11'
+      issuer: Amazon
+      serialNumber: B2D9FA16
+    issuerURI: https://www.example.com
+    logoImageData:
+      file_url: '[?? THUNDER_LOGO_URL ??]'
+    name: Test
+    nameIdentifierFormat: urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress
+    providerName: Salesforce
+    relyingPartyIdentifier: https://login.usw2.pure.cloud/saml/processshepherd/providers/f0ae22c5-36cb-4d5d-9370-3d129af6d5e3
+    signAuthnRequests: true
+    sloBinding: urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect
+    sloURI: /test/test
+    ssoBinding: urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect
+    ssoTargetURI: https://www.example.com
+  evaluator_script: null
+  evaluator_script_searches: []
+  iterator_script: null
+  iterator_script_ecmascript_standard: es6
+  iterator_script_searches: []
+  object_lookup: null
+  object_type: GenCloudIdentityproviders
+enforcing: true
+environment: 1
+name: IdentityProviderTest
+run_in_background: false
+run_type: stop
+variable: []
