@@ -7,7 +7,7 @@ action:
       expirationDate: '2030-03-29T12:49:11'
       issuer: Amazon
       serialNumber: B2D9FA16
-    issuerURI: https://www.example.com
+    issuerURI: '[?? GOOGLE_LOGO_URL ??]'
     logoImageData:
       file_url: '[?? THUNDER_LOGO_URL ??]'
     name: Test
