@@ -28,7 +28,7 @@ action:
   object_type: GenCloudIdentityproviders
 enforcing: true
 environment: 1
-name: 'Identity Provider Test I'
+name: 'Identity Provider Test'
 run_in_background: false
 run_type: stop
 variable: []
