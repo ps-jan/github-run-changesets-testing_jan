@@ -9,7 +9,7 @@ action:
       serialNumber: B2D9FA16
     issuerURI: '[?? GOOGLE_LOGO_URL ??]'
     logoImageData:
-      file_url: '[?? THUNDER_LOGO_URL ??]'
+      file_url: '[?? HUBSTAFF_LOGO_URL ??]'
     name: Test
     nameIdentifierFormat: urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress
     providerName: Salesforce

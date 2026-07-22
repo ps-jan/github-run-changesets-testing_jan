@@ -20,6 +20,7 @@ env:
   INPROD_FILES: |
     THUNDER_LOGO_URL=./assets/thunder-logo.jpg
     GOOGLE_LOGO_URL=./assets/google-logo.png
+    HUBSTAFF_LOGO_URL=./assets/hubspot-logo.svg
 
 jobs:
   deploy:
